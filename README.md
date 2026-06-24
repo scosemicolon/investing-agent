@@ -8,7 +8,7 @@ A Flask-based REST API that generates creative business ideas using AutoGen AI a
 ### Features
 - Designed to spark **creativity, collaboration, and customization**.
 - **Multi-Agent AI System:**  Uses AutoGen framework with specialized agents
-* **Dynamic Agent Creation:** Automatically watches creator, agent superviser & generates **n** distinct agents.
+* **Dynamic Agent Creation:** Automatically watches the creator, supervises agents, and generates **n** distinct agents.
 - **Flask RESTful API:** Clean, well-documented API endpoints
 - **Areas of interest:** Focus on business domains you're passionate about or exploring.
 - **Logging & Exception handling:** Comprehensive logging to monitor agent activity and troubleshoot issues.
@@ -102,11 +102,11 @@ Content-Type: application/json
 ```
 ## Output Expectations
 ```
-> Checkout Sample ideas on "src/ideas" folder from five distinct Worker agent.
+> Check out sample ideas in the "src/ideas" folder from five distinct worker agents.
 
-> Checkout autonomus agent discussions on "src/agents" folder.
+> Check out autonomous agent discussions in the "src/agents" folder.
 
-> Consult to flow diagram in the assets folder for comprehensive understanding on Agentic AI.
+> Consult the flow diagram in the assets folder for a clearer understanding of Agentic AI.
 ```
 ![Output Execution flow](assets/business_idea_generator_agentic_ai.gif)
 ## Project Structure
